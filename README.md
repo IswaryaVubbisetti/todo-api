@@ -1,4 +1,3 @@
-# todo-api
 # To-Do API
 
 A simple REST API built with FastAPI for managing a to-do list. Tasks are stored in memory, so they reset when the server restarts.
@@ -29,4 +28,4 @@ A simple REST API built with FastAPI for managing a to-do list. Tasks are stored
 
 ## Tech
 
-Python 3.13, FastAPI, Uvicorn, Pydantic
+Python 3.13, FastAPI, Uvicorn,
